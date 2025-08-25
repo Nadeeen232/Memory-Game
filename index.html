@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <div class="header">
+        <h1>Memory Card Game</h1>
+      </div>
+
+      <div class="info">
+        <div class="timer">
+          <span class="timer-value" id="timer">05:00</span>
+          <span class="timer-label">TIME LEFT</span>
+        </div>
+        <div class="moves">
+          <span class="moves-value" id="moves">0</span>
+          <span class="moves-label">MOVES</span>
+        </div>
+      </div>
+
+      <div class="game-board" id="gameBoard"></div>
+
+      <div class="controls">
+        <button id="startBtn">Start Game</button>
+        <button id="submitBtn" class="hidden">Submit Score</button>
+        <button id="restartBtn" class="hidden">Restart Game</button>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay hidden"></div>
+
+    <div id="gameOver" class="game-over hidden">
+      <h2>Game Over!</h2>
+      <div class="score-display" id="finalScore">Score: 0</div>
+      <div class="stars" id="stars">
+        <span class="star">★</span>
+        <span class="star">★</span>
+        <span class="star">★</span>
+        <span class="star">★</span>
+        <span class="star">★</span>
+      </div>
+      <div class="rating-text" id="ratingText"></div>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
